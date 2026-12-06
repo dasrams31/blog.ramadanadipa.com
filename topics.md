@@ -54,7 +54,7 @@
 - [x] Docker Compose untuk developer: Laravel + MySQL + Redis
 - [x] Cara setting SSH key: login VPS tanpa password
 - [x] Nginx reverse proxy: jalankan banyak aplikasi di satu VPS
-- [ ] Cron job di Linux: jadwalkan tugas otomatis tiap hari
+- [x] Cron job di Linux: jadwalkan tugas otomatis tiap hari
 - [ ] Cara aman konfigurasi firewall UFW di VPS Ubuntu
 - [ ] Monitoring sederhana: cek aplikasi down dengan uptime script
 
