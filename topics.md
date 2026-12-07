@@ -55,7 +55,7 @@
 - [x] Cara setting SSH key: login VPS tanpa password
 - [x] Nginx reverse proxy: jalankan banyak aplikasi di satu VPS
 - [x] Cron job di Linux: jadwalkan tugas otomatis tiap hari
-- [ ] Cara aman konfigurasi firewall UFW di VPS Ubuntu
+- [x] Cara aman konfigurasi firewall UFW di VPS Ubuntu
 - [ ] Monitoring sederhana: cek aplikasi down dengan uptime script
 
 ## Karier Developer
