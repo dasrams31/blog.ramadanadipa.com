@@ -95,7 +95,7 @@
 - [x] AI review di IDE vs di pull request: kapan pakai yang mana
 - [x] Biaya AI code review 2026: AI credits, Actions minutes, dan kontrol anggaran
 - [x] AI reviewer untuk repo monorepo: konteks penuh vs diff saja
-- [ ] AI review untuk tim kecil Indonesia: setup gratis untuk repo open source
+- [x] AI review untuk tim kecil Indonesia: setup gratis untuk repo open source
 - [ ] GPT-6.2 Astra dan Sol: model OpenAI terbaru untuk coding dan agent
 - [ ] Gemini 4 Neon: model mid-tier Google dengan konteks 1 juta token
 - [ ] Claude Ship: AI yang bisa approve PR sendiri, aman atau tidak
