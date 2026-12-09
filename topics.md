@@ -56,7 +56,7 @@
 - [x] Nginx reverse proxy: jalankan banyak aplikasi di satu VPS
 - [x] Cron job di Linux: jadwalkan tugas otomatis tiap hari
 - [x] Cara aman konfigurasi firewall UFW di VPS Ubuntu
-- [ ] Monitoring sederhana: cek aplikasi down dengan uptime script
+- [x] Monitoring sederhana: cek aplikasi down dengan uptime script
 
 ## Karier Developer
 - [ ] Roadmap full stack developer 2026: urutan belajar yang benar
