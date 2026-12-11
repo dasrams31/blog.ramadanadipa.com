@@ -59,7 +59,7 @@
 - [x] Monitoring sederhana: cek aplikasi down dengan uptime script
 
 ## Karier Developer
-- [ ] Roadmap full stack developer 2026: urutan belajar yang benar
+- [x] Roadmap full stack developer 2026: urutan belajar yang benar
 - [ ] Cara membuat portfolio developer yang dilirik recruiter
 - [ ] 10 pertanyaan interview kerja programmer pemula + jawaban
 - [ ] Freelance vs kerja kantoran untuk programmer Indonesia
