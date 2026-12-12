@@ -97,7 +97,7 @@
 - [x] AI reviewer untuk repo monorepo: konteks penuh vs diff saja
 - [x] AI review untuk tim kecil Indonesia: setup gratis untuk repo open source
 - [x] GPT-6.2 Astra dan Sol: model OpenAI terbaru untuk coding dan agent
-- [ ] Gemini 4 Neon: model mid-tier Google dengan konteks 1 juta token
+- [x] Gemini 4 Neon: model mid-tier Google dengan konteks 1 juta token
 - [ ] Claude Ship: AI yang bisa approve PR sendiri, aman atau tidak
 - [ ] Qwen4-Max: flagship multimodal Alibaba untuk coding
 - [ ] Insiden supply chain PyPI Agent Framework: pelajaran keamanan untuk agen AI
