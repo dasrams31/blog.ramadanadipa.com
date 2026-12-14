@@ -61,7 +61,7 @@
 ## Karier Developer
 - [x] Roadmap full stack developer 2026: urutan belajar yang benar
 - [x] Cara membuat portfolio developer yang dilirik recruiter
-- [ ] 10 pertanyaan interview kerja programmer pemula + jawaban
+- [x] 10 pertanyaan interview kerja programmer pemula + jawaban
 - [ ] Freelance vs kerja kantoran untuk programmer Indonesia
 - [ ] Cara menulis CV ATS-friendly untuk developer
 - [ ] Git untuk pemula: commit, branch, dan pull request
