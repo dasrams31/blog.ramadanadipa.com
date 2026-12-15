@@ -98,7 +98,7 @@
 - [x] AI review untuk tim kecil Indonesia: setup gratis untuk repo open source
 - [x] GPT-6.2 Astra dan Sol: model OpenAI terbaru untuk coding dan agent
 - [x] Gemini 4 Neon: model mid-tier Google dengan konteks 1 juta token
-- [ ] Claude Ship: AI yang bisa approve PR sendiri, aman atau tidak
+- [x] Claude Ship: AI yang bisa approve PR sendiri, aman atau tidak
 - [ ] Qwen4-Max: flagship multimodal Alibaba untuk coding
 - [ ] Insiden supply chain PyPI Agent Framework: pelajaran keamanan untuk agen AI
 - [ ] Biaya AI 2026: dari harga per token ke harga per tugas selesai
