@@ -17,6 +17,8 @@
 - [x] Cara kirim email di Laravel dengan Mailtrap/SMTP Gmail
 - [x] Laravel queue dan jobs: kirim email tanpa bikin web lemot
 - [x] Pagination dan search sederhana di Laravel Blade
+- [ ] Laravel Sanctum: autentikasi API dengan token untuk SPA dan mobile
+- [ ] Cara membuat CRUD lengkap Laravel dengan Livewire untuk pemula
 
 ## React / Next.js
 - [x] useState dan useEffect di React: penjelasan untuk pemula
@@ -27,6 +29,8 @@
 - [x] React Router: navigasi antar halaman tanpa reload
 - [x] Conditional rendering di React: 5 pola yang wajib tahu
 - [x] Cara deploy aplikasi Next.js ke VPS dengan PM2
+- [ ] TanStack Query di React: fetch data tanpa useEffect yang ribet
+- [ ] Cara membuat dark mode di Next.js dengan Tailwind CSS
 
 ## PostgreSQL / Database
 - [x] PostgreSQL vs MySQL: mana yang cocok untuk project kamu
@@ -36,6 +40,7 @@
 - [x] Cara backup dan restore database PostgreSQL otomatis
 - [x] Foreign key dan relasi tabel: konsep database untuk pemula
 - [x] Query agregat SQL: COUNT, SUM, AVG, GROUP BY
+- [ ] Transaksi database PostgreSQL: BEGIN, COMMIT, dan ROLLBACK dengan contoh
 
 ## Integrasi AI
 - [x] Cara integrasi OpenAI API di aplikasi Laravel
@@ -47,6 +52,7 @@
 - [x] Menghemat biaya API AI: caching, batching, dan pilih model murah
   (sudah terbit 2026-11-10 sebagai "Biaya API AI 2026: Model Lokal vs Cloud" — caching, batch API, dan router hemat sudah dibahas di sana, dicoret 2026-11-22)
 - [x] Membuat asisten coding: integrasi AI di VS Code workflow
+- [ ] Cara membuat fitur chat AI streaming di Laravel dengan Server-Sent Events
 
 ## VPS / DevOps
 - [x] Cara deploy website Laravel ke VPS Ubuntu dengan Nginx
@@ -57,16 +63,20 @@
 - [x] Cron job di Linux: jadwalkan tugas otomatis tiap hari
 - [x] Cara aman konfigurasi firewall UFW di VPS Ubuntu
 - [x] Monitoring sederhana: cek aplikasi down dengan uptime script
+- [ ] Cara backup otomatis VPS ke Google Drive dengan rclone dan cron
+- [ ] Log rotation dan journald: mencegah disk VPS penuh karena log
 
 ## Karier Developer
 - [x] Roadmap full stack developer 2026: urutan belajar yang benar
 - [x] Cara membuat portfolio developer yang dilirik recruiter
 - [x] 10 pertanyaan interview kerja programmer pemula + jawaban
-- [ ] Freelance vs kerja kantoran untuk programmer Indonesia
+- [x] Freelance vs kerja kantoran untuk programmer Indonesia
 - [ ] Cara menulis CV ATS-friendly untuk developer
 - [ ] Git untuk pemula: commit, branch, dan pull request
 - [ ] VS Code extensions wajib untuk web developer
 - [ ] Cara mengatasi tutorial hell: dari nonton ke bikin project
+- [ ] Cara menentukan tarif freelance programmer pemula di Indonesia
+- [ ] LinkedIn untuk developer Indonesia: profil yang dilirik recruiter
 
 ## AI Trends (dijadwalkan: Selasa, Kamis, Sabtu — riset berita terkini dulu via web search sebelum nulis)
 - [x] Tren model AI open source 2026: yang wajib dicoba developer Indonesia
