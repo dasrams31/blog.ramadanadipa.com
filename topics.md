@@ -17,7 +17,7 @@
 - [x] Cara kirim email di Laravel dengan Mailtrap/SMTP Gmail
 - [x] Laravel queue dan jobs: kirim email tanpa bikin web lemot
 - [x] Pagination dan search sederhana di Laravel Blade
-- [ ] Laravel Sanctum: autentikasi API dengan token untuk SPA dan mobile
+- [x] Laravel Sanctum: autentikasi API dengan token untuk SPA dan mobile
 - [ ] Cara membuat CRUD lengkap Laravel dengan Livewire untuk pemula
 
 ## React / Next.js
