@@ -110,7 +110,7 @@
 - [x] Gemini 4 Neon: model mid-tier Google dengan konteks 1 juta token
 - [x] Claude Ship: AI yang bisa approve PR sendiri, aman atau tidak
 - [x] Qwen4-Max: flagship multimodal Alibaba untuk coding
-- [ ] Insiden supply chain PyPI Agent Framework: pelajaran keamanan untuk agen AI
+- [x] Insiden supply chain PyPI Agent Framework: pelajaran keamanan untuk agen AI
 - [ ] Biaya AI 2026: dari harga per token ke harga per tugas selesai
 - [ ] Keamanan AI agent: izin, sandbox, dan kenapa prompt saja tidak cukup
 - [ ] Menjalankan banyak coding agent sekaligus: Fleetify dan git worktree
