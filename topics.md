@@ -111,8 +111,19 @@
 - [x] Claude Ship: AI yang bisa approve PR sendiri, aman atau tidak
 - [x] Qwen4-Max: flagship multimodal Alibaba untuk coding
 - [x] Insiden supply chain PyPI Agent Framework: pelajaran keamanan untuk agen AI
-- [ ] Biaya AI 2026: dari harga per token ke harga per tugas selesai
+- [x] Biaya AI 2026: dari harga per token ke harga per tugas selesai
 - [ ] Keamanan AI agent: izin, sandbox, dan kenapa prompt saja tidak cukup
 - [ ] Menjalankan banyak coding agent sekaligus: Fleetify dan git worktree
 - [ ] Model lokal 27B di laptop: Ternary Bonsai 2.5 dan klaim SWE-bench
 - [ ] Microsoft MAI Code 2: model coding enterprise di dalam Copilot
+
+- [ ] Gemini Helium: model cepat Google pengganti Hydrogen, hemat token output
+- [ ] Muse Glimmer 1.5: model open weights 30B Meta untuk coding agent lokal
+- [ ] Perplexity for Engineering: coding agent yang ganti model di tengah tugas
+- [ ] DeepSeek V4.1 Flash 1214: open weights MIT yang naik di Terminal-Bench
+- [ ] Mistral 5 Nano dan Flash: open weight Eropa, jalan di satu GPU
+- [ ] GPT-Live-1.2: voice agent full duplex yang dengar, bicara, dan lihat layar
+- [ ] Kredensial coding agent jadi target: serangan Vite, worm AI Hulud, dan LiteLLM
+- [ ] INTELLECT-4: model rekursif open weight untuk tugas coding panjang
+- [ ] Cohere North Code: governance dan audit log untuk coding agent enterprise
+- [ ] Model AI berpagar: Gemini Titanium dan era capability yang dibatasi izin
