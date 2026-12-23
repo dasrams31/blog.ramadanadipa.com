@@ -30,7 +30,7 @@
 - [x] Conditional rendering di React: 5 pola yang wajib tahu
 - [x] Cara deploy aplikasi Next.js ke VPS dengan PM2
 - [x] TanStack Query di React: fetch data tanpa useEffect yang ribet
-- [ ] Cara membuat dark mode di Next.js dengan Tailwind CSS
+- [x] Cara membuat dark mode di Next.js dengan Tailwind CSS
 
 ## PostgreSQL / Database
 - [x] PostgreSQL vs MySQL: mana yang cocok untuk project kamu
