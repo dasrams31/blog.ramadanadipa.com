@@ -112,7 +112,7 @@
 - [x] Qwen4-Max: flagship multimodal Alibaba untuk coding
 - [x] Insiden supply chain PyPI Agent Framework: pelajaran keamanan untuk agen AI
 - [x] Biaya AI 2026: dari harga per token ke harga per tugas selesai
-- [ ] Keamanan AI agent: izin, sandbox, dan kenapa prompt saja tidak cukup
+- [x] Keamanan AI agent: izin, sandbox, dan kenapa prompt saja tidak cukup
 - [ ] Menjalankan banyak coding agent sekaligus: Fleetify dan git worktree
 - [ ] Model lokal 27B di laptop: Ternary Bonsai 2.5 dan klaim SWE-bench
 - [ ] Microsoft MAI Code 2: model coding enterprise di dalam Copilot
