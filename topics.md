@@ -40,7 +40,7 @@
 - [x] Cara backup dan restore database PostgreSQL otomatis
 - [x] Foreign key dan relasi tabel: konsep database untuk pemula
 - [x] Query agregat SQL: COUNT, SUM, AVG, GROUP BY
-- [ ] Transaksi database PostgreSQL: BEGIN, COMMIT, dan ROLLBACK dengan contoh
+- [x] Transaksi database PostgreSQL: BEGIN, COMMIT, dan ROLLBACK dengan contoh
 
 ## Integrasi AI
 - [x] Cara integrasi OpenAI API di aplikasi Laravel
