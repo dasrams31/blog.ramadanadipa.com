@@ -52,7 +52,7 @@
 - [x] Menghemat biaya API AI: caching, batching, dan pilih model murah
   (sudah terbit 2026-11-10 sebagai "Biaya API AI 2026: Model Lokal vs Cloud" — caching, batch API, dan router hemat sudah dibahas di sana, dicoret 2026-11-22)
 - [x] Membuat asisten coding: integrasi AI di VS Code workflow
-- [ ] Cara membuat fitur chat AI streaming di Laravel dengan Server-Sent Events
+- [x] Cara membuat fitur chat AI streaming di Laravel dengan Server-Sent Events
 
 ## VPS / DevOps
 - [x] Cara deploy website Laravel ke VPS Ubuntu dengan Nginx
