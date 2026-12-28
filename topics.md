@@ -63,7 +63,7 @@
 - [x] Cron job di Linux: jadwalkan tugas otomatis tiap hari
 - [x] Cara aman konfigurasi firewall UFW di VPS Ubuntu
 - [x] Monitoring sederhana: cek aplikasi down dengan uptime script
-- [ ] Cara backup otomatis VPS ke Google Drive dengan rclone dan cron
+- [x] Cara backup otomatis VPS ke Google Drive dengan rclone dan cron
 - [ ] Log rotation dan journald: mencegah disk VPS penuh karena log
 
 ## Karier Developer
