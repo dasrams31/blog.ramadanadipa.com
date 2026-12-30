@@ -64,7 +64,7 @@
 - [x] Cara aman konfigurasi firewall UFW di VPS Ubuntu
 - [x] Monitoring sederhana: cek aplikasi down dengan uptime script
 - [x] Cara backup otomatis VPS ke Google Drive dengan rclone dan cron
-- [ ] Log rotation dan journald: mencegah disk VPS penuh karena log
+- [x] Log rotation dan journald: mencegah disk VPS penuh karena log
 
 ## Karier Developer
 - [x] Roadmap full stack developer 2026: urutan belajar yang benar
