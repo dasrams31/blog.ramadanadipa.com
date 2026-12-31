@@ -115,7 +115,7 @@
 - [x] Keamanan AI agent: izin, sandbox, dan kenapa prompt saja tidak cukup
 - [x] Menjalankan banyak coding agent sekaligus: Fleetify dan git worktree
 - [x] Model lokal 27B di laptop: Ternary Bonsai 2.5 dan klaim SWE-bench
-- [ ] Microsoft MAI Code 2: model coding enterprise di dalam Copilot
+- [x] Microsoft MAI Code 2: model coding enterprise di dalam Copilot
 
 - [ ] Gemini Helium: model cepat Google pengganti Hydrogen, hemat token output
 - [ ] Muse Glimmer 1.5: model open weights 30B Meta untuk coding agent lokal
