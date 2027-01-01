@@ -71,7 +71,7 @@
 - [x] Cara membuat portfolio developer yang dilirik recruiter
 - [x] 10 pertanyaan interview kerja programmer pemula + jawaban
 - [x] Freelance vs kerja kantoran untuk programmer Indonesia
-- [ ] Cara menulis CV ATS-friendly untuk developer
+- [x] Cara menulis CV ATS-friendly untuk developer
 - [ ] Git untuk pemula: commit, branch, dan pull request
 - [ ] VS Code extensions wajib untuk web developer
 - [ ] Cara mengatasi tutorial hell: dari nonton ke bikin project
