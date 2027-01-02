@@ -117,7 +117,7 @@
 - [x] Model lokal 27B di laptop: Ternary Bonsai 2.5 dan klaim SWE-bench
 - [x] Microsoft MAI Code 2: model coding enterprise di dalam Copilot
 
-- [ ] Gemini Helium: model cepat Google pengganti Hydrogen, hemat token output
+- [x] Gemini Helium: model cepat Google pengganti Hydrogen, hemat token output
 - [ ] Muse Glimmer 1.5: model open weights 30B Meta untuk coding agent lokal
 - [ ] Perplexity for Engineering: coding agent yang ganti model di tengah tugas
 - [ ] DeepSeek V4.1 Flash 1214: open weights MIT yang naik di Terminal-Bench
